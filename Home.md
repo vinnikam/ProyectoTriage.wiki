@@ -7,3 +7,4 @@ Proyecto general para gestiona un triage de una entidad de salud.
 
 
 Author: MS. Giovanni Briceño 
+Fecha de última modificación 2/11/2026
