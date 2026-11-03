@@ -8,7 +8,7 @@ _SOLUCION 2_
 * [Requerimientos solucion 2](requerimientos2)
 * [Diagrama de flujo de la solución 2](diagrama-flujo2)
 
-DISEÑO
+#### DISEÑO
 
 _SOLUCION 1_
 * [Diagrama de la solución 1](diagrama-clases)
