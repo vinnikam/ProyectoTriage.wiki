@@ -4,3 +4,4 @@
 
 DISEÑO
 * [Diagrama de la solución](diagrama-clases)
+* [Diagrama 1 de la solucion](diagrama-clases1)
