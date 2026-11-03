@@ -1,43 +1,27 @@
-classDiagram
+          REGISTRO
 
-class PacienteDTO{
-    codigo
-    nombre
-    edad
-    diagnostico
-}
+           Paciente
+               │
+               ▼
 
-class Nodo{
-    dato
-    siguiente
-}
+       COLA DE LLEGADA
 
-class ListaEnlazada{
-    insertarInicio()
-    insertarFinal()
-    buscar()
-    eliminar()
-}
+               │
+               ▼
 
-class ColaPacientes{
-    agregar()
-    atender()
-    siguiente()
-}
+         TRIAGE
 
-class PilaHistorial{
-    registrar()
-    ultimo()
-    historial()
-}
+       ┌───────┴───────┐
+       ▼               ▼
 
-class PacienteService
+ALTA PRIORIDAD     NORMAL
 
-ListaEnlazada *-- Nodo
-ColaPacientes *-- Nodo*PilaHistorial *-- Nodo
+       │               │
+       └───────┬───────┘
+               ▼
 
-Nodo*--> PacienteDTO
+         ATENCIÓN
 
-PacienteService -*> ListaEn*azada
-PacienteService --> ColaPaci*ntes
-PacienteService --> PilaHisto*ial
+               ▼
+
+     PILA DE ATENDIDOS
