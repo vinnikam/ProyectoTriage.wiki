@@ -1,54 +1,43 @@
-@startuml
+classDiagram
 
-class PacienteDTO {
-    -codigo : String
-    -nombre : String
-    -edad : int
-    -diagnostico : String
+class PacienteDTO{
+    codigo
+    nombre
+    edad
+    diagnostico
 }
 
-class Nodo {
-    -dato
-    -siguiente
+class Nodo{
+    dato
+    siguiente
 }
 
-class ListaEnlazada {
-    +insertarInicio()
-    +insertarFinal()
-    +buscar()
-    +eliminar()
+class ListaEnlazada{
+    insertarInicio()
+    insertarFinal()
+    buscar()
+    eliminar()
 }
 
-class ColaPacientes {
-    +agregar()
-    +atender()
-    +siguiente()
+class ColaPacientes{
+    agregar()
+    atender()
+    siguiente()
 }
 
-class PilaHistorial {
-    +registrar()
-    +ultimo()
-    +historial()
+class PilaHistorial{
+    registrar()
+    ultimo()
+    historial()
 }
 
-class PacienteService {
-    -lista
-    -cola
-    -historial
-
-    +crearPaciente()
-    +agendarPaciente()
-    +atenderPaciente()
-}
+class PacienteService
 
 ListaEnlazada *-- Nodo
-ColaPacientes *-- Nodo
-PilaHistorial *-- Nodo
+ColaPacientes *-- Nodo*PilaHistorial *-- Nodo
 
-Nodo --> PacienteDTO
+Nodo*--> PacienteDTO
 
-PacienteService --> ListaEnlazada
-PacienteService --> ColaPacientes
-PacienteService --> PilaHistorial
-
-@enduml
+PacienteService -*> ListaEn*azada
+PacienteService --> ColaPaci*ntes
+PacienteService --> PilaHisto*ial
