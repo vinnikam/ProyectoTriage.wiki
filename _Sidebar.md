@@ -7,6 +7,9 @@ _SOLUCION 1_
 _SOLUCION 2_
 * [Requerimientos solucion 2](requerimientos2)
 
+_SOLUCION 3_
+* [Requerimientos solucion 3](requerimientos3)
+
 #### DISEÑO
 
 _SOLUCION 1_
@@ -15,3 +18,6 @@ _SOLUCION 1_
 
 _SOLUCION 2_
 * [Diagrama de la solución 2](diagrama-clases2)
+
+_SOLUCION 3_
+* [Diagrama de la solución 3](diagrama-clases3)
